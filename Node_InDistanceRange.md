@@ -1,4 +1,6 @@
 ![image](https://user-images.githubusercontent.com/34429337/118762677-326e3800-b8a9-11eb-91b6-c53d32f52667.png)
+## Description
+確認兩個物件之間的距離是否在指定區間內。
 ## Members
 ### Origin
 基準參考物，可接受Vector3、FruitArea及Int三種類型。
