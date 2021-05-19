@@ -2,7 +2,7 @@
 ## Members
 ### Target Variable
 目標變數，可接受Vector3、FruitArea、Int型別。<br>
-Vector3:指定移動座標(可搭配AimTarget節點取得預判後座標使用)<br>
+Vector3:指定移動座標(可搭配**AimTarget**節點取得預判後座標使用)<br>
 FruitArea:移動到食物群集位置(群集中心點)<br>
 Int:移動到指定玩家ID(SeatId)的座標<br>
 ### Arrive Distance
