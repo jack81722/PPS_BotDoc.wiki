@@ -10,6 +10,7 @@
 ## 烘焙範圍預覽(白色邊線)
 ![烘焙範圍預覽(白色邊線)](https://user-images.githubusercontent.com/34429337/118750818-c84a9880-b892-11eb-8258-be477f6182a7.png)
 ## 烘焙圖
+烘焙後的圖必須開啟**Read/Write Enabled**
 ![烘焙出來的圖](https://user-images.githubusercontent.com/34429337/118750681-70139680-b892-11eb-832b-b42450c42592.png)
 ## 烘焙資訊
 ![烘焙資訊](https://user-images.githubusercontent.com/34429337/118750715-86b9ed80-b892-11eb-903c-ba15923268a0.png)
