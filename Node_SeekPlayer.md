@@ -1,4 +1,6 @@
 ![image](https://user-images.githubusercontent.com/34429337/118754530-df40b900-b899-11eb-920e-f55ba41c60e6.png)
+## Description
+根據指定條件搜尋目標玩家(不論Bot或真人)，並根據策略找到最優的目標玩家。
 ## Members
 ### Target Seat
 目標玩家，可設定成區域變數供其他節點使用(如**MoveToward**)
