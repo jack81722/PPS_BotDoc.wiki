@@ -1,5 +1,7 @@
 
 ![image](https://user-images.githubusercontent.com/34429337/118751816-92a6af00-b894-11eb-9840-b838d169223f.png)
+## Description
+對指定範圍內的障礙物(玩家)進行迴避，將所有射線得到的向量反向後總和得到一個向量，並控制Bot朝向該向量移動。
 ## Members
 ### Detect Degree
 偵測角度範圍(0~360)，以移動方向正前方為基準。
