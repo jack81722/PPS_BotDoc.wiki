@@ -1,4 +1,6 @@
 ![image](https://user-images.githubusercontent.com/34429337/118753643-fe3e4b80-b897-11eb-891e-712503d7fe4e.png)
+## Description
+朝指定的目標或位置施放指定欄位的技能。
 ## Members
 ### Skill Id
 技能欄位Id。
