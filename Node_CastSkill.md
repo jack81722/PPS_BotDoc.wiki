@@ -4,6 +4,6 @@
 技能欄位Id。
 ### Target
 目標，可接受Vector3、FruitArea與Int三種類型。<br>
-Vector3:指定施放座標(可搭配**AimTarget**的回傳值進行預判)<br>
-FruitArea:朝指定食物群集位置(群集中心點)施放技能<br>
-Int:朝指定玩家ID(SeatId)的座標施放指定技能<br>
+* Vector3:指定施放座標(可搭配**AimTarget**的回傳值進行預判)<br>
+* FruitArea:朝指定食物群集位置(群集中心點)施放技能<br>
+* Int:朝指定玩家ID(SeatId)的座標施放指定技能<br>
