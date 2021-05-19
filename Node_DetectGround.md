@@ -3,7 +3,7 @@
 ### Map Text
 烘焙圖
 ### Map Info
-烘焙資訊
+烘焙資訊，必須與烘焙圖成對。
 ### Detect Distance
 偵測距離
 ### Points
